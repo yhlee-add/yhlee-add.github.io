@@ -16,7 +16,7 @@ export const publicationData: Publication[] = [
   // If you don't want to show publications, just make the array empty.
   {
     year: "2027",
-    conference: "Under review at ICLR",
+    conference: "ICLR",
     title: "What Does Fréchet Distance Measure? A Directional Decomposition",
     authors: "Yunghee Lee, Jaeyeon Kim",
     paperUrl: "https://arxiv.org/pdf/2610.05518",

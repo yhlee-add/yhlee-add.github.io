@@ -15,7 +15,7 @@ export const experienceData: Experience[] = [
     company: "Independent Research",
     description:
       [
-        "Decomposed the Fréchet distance exactly over interpretable feature directions. [Under review at ICLR 2027]",
+        "Decomposed the Fréchet distance exactly over interpretable feature directions. [ICLR 2027]",
       ],
   },
   {
